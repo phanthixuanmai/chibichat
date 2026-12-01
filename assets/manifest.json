@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "canvas": { "width": 240, "height": 300 },
+  "items": [
+    { "id": "skin-peach", "type": "skin", "file": "skin/peach.svg", "zIndex": 20, "anchor": { "x": 0, "y": 0 }, "tintable": true },
+    { "id": "hair-front-purple", "type": "hair-front", "file": "hair/front-purple.svg", "zIndex": 60, "anchor": { "x": 0, "y": 0 }, "tintable": true },
+    { "id": "shirt-pink", "type": "clothes", "file": "clothes/shirt-pink.svg", "zIndex": 30, "anchor": { "x": 0, "y": 0 }, "tintable": true },
+    { "id": "ribbon-yellow", "type": "accessory", "file": "accessories/ribbon-yellow.svg", "zIndex": 70, "anchor": { "x": 0, "y": 0 }, "tintable": true }
+  ]
+}
